@@ -1,0 +1,35 @@
+:root{color-scheme:dark;--gold:#ffb23e;--rule:#37383a;--paper:#faf8f3}
+*{box-sizing:border-box}
+body{margin:auto;width:min(1100px,90%);background:#111214;color:var(--paper);font:17px/1.65 system-ui,sans-serif}
+a{color:var(--gold);text-underline-offset:4px;overflow-wrap:anywhere}
+a:hover{color:white}
+:focus-visible{outline:3px solid var(--gold);outline-offset:5px}
+header,footer,nav,.brand,.actions{display:flex;align-items:center;gap:1.4rem;flex-wrap:wrap}
+header,footer{justify-content:space-between;padding:22px 0;font-size:.94rem}
+header{border-bottom:1px solid var(--rule)}
+footer{border-top:1px solid var(--rule);color:#bdbfc2;margin-top:5rem}
+.brand,nav a{text-decoration:none;color:inherit;padding:9px 0}
+.brand{font-weight:700;gap:11px;letter-spacing:-.025em}
+.brand img{width:34px}
+nav a[aria-current],nav a:hover,small{color:var(--gold)}
+main{max-width:740px;margin:clamp(42px,7vw,94px) auto}
+small{font:600 .8rem/1.6 ui-monospace,monospace;letter-spacing:.13em;text-transform:uppercase}
+h1,h2{line-height:1.1;letter-spacing:-.045em;text-wrap:balance}
+h1{font-size:clamp(2.65rem,6vw,4.7rem);margin:.22em 0}
+h2{font-size:1.55rem;margin:2em 0 .6em}
+p,li,details{color:#cbcccf}
+strong,summary{color:var(--paper)}
+li+li{margin-top:.65rem}
+.lead{font-size:1.22rem;max-width:58ch}
+.hero{max-width:none;display:grid;grid-template-columns:1fr 1.18fr;align-items:center;gap:6%}
+.hero h1{font-size:clamp(4rem,8vw,7rem)}
+.scene{width:100%;border-radius:22px}
+.actions{margin-top:2rem}
+.primary{background:var(--gold);color:#161719;padding:12px 22px;border-radius:50px;font-weight:650;text-decoration:none}
+.primary:hover{background:#ffd390;color:#111}
+details{border-bottom:1px solid var(--rule);padding:5px 0}
+summary{cursor:pointer;padding:14px 0;font-weight:600}
+summary::marker{color:var(--gold)}
+aside{border-left:3px solid var(--gold);background:#1d1e20;padding:1.4rem;margin-top:3rem}
+aside h2,aside p{margin:0 0 .6rem}
+@media(max-width:760px){.hero{grid-template-columns:1fr;gap:32px}header,footer{gap:6px 20px}body{font-size:16px}footer{margin-top:3rem}.scene{max-height:440px;object-fit:cover}}
