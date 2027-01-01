@@ -1,0 +1,190 @@
+[
+  {
+    "slug": "tiltlab",
+    "name": "TiltLab",
+    "category": "Photography & video",
+    "platforms": "iPhone · iPad",
+    "stage": "Preparing for release",
+    "headline": "See the world in miniature.",
+    "short": "Shape selective focus as you shoot or edit, turning everyday scenes into miniature worlds.",
+    "description": "A dedicated tilt-shift camera and editor. Create a narrow band of sharp focus, place it where the story is, and blend the surrounding blur in real time.",
+    "features": [
+      [
+        "Capture your way",
+        "Shoot photos, video and time-lapse with a live tilt-shift preview."
+      ],
+      [
+        "Make the focus yours",
+        "Choose a linear, angled or radial focus region. Move it, resize it and control blur and softness."
+      ],
+      [
+        "Create now, refine later",
+        "Choose an applied effect or keep clean footage with editable settings. Import existing photos and videos to edit."
+      ],
+      [
+        "Keep your work",
+        "Export to Photos or share a separate copy. Capture and processing happen on your device."
+      ]
+    ],
+    "note": "Planned minimum: iOS and iPadOS 18. Capture resolutions, frame rates and modes depend on your device. See TiltLab support for details.",
+    "support": "tiltlab/support/index.html",
+    "privacy": "tiltlab/privacy/index.html",
+    "appStoreUrl": null,
+    "qrCode": null
+  },
+  {
+    "slug": "compresslab",
+    "name": "CompressLab",
+    "category": "Photo & video utility",
+    "platforms": "iPhone · iPad · Mac",
+    "stage": "Preparing for release",
+    "headline": "Smaller files. More control.",
+    "short": "Create smaller, shareable copies of your photos and videos without sacrificing your originals.",
+    "description": "Choose the right size and quality for the way you share. CompressLab is built around a simple workflow: pick media, set output options, compare the result and save a separate copy.",
+    "features": [
+      [
+        "Control the output",
+        "Choose presets or fine-tune video codec, resolution, quality, bitrate and other supported settings."
+      ],
+      [
+        "Compare before saving",
+        "Review original and encoded copies side by side or with a slider, along with file-size information."
+      ],
+      [
+        "Work through a batch",
+        "Apply shared settings to a group of photos or videos and save copies to a destination."
+      ],
+      [
+        "Keep the source",
+        "Create a delivery copy without overwriting your original. RAW conversion depends on camera and system support."
+      ]
+    ],
+    "note": "Planned for iOS and iPadOS 18 and macOS 15 or later. Format, RAW and encoding support depend on the device and operating system.",
+    "appStoreUrl": null,
+    "qrCode": null
+  },
+  {
+    "slug": "playlab",
+    "name": "PlayLab",
+    "category": "Media playback",
+    "platforms": "iPhone · iPad · Mac",
+    "stage": "In development",
+    "headline": "Make playback simple again.",
+    "short": "A clean, focused player for your local video and music files.",
+    "description": "A distraction-free way to open and watch or listen to your own media. PlayLab puts familiar controls and flexible playback at the center, not a streaming catalog.",
+    "features": [
+      [
+        "Open your own media",
+        "Choose files or a folder, or select videos from Photos where supported."
+      ],
+      [
+        "Take control",
+        "Play, pause, seek and manage a simple playlist without unnecessary distractions."
+      ],
+      [
+        "Review the details",
+        "Explore frame stepping and still-frame capture in supported playback modes."
+      ],
+      [
+        "Designed for each device",
+        "A native experience with keyboard-friendly controls on Mac and touch-friendly controls on mobile."
+      ]
+    ],
+    "note": "Supported file types and playback features may vary by platform. Final compatibility will be listed at release.",
+    "appStoreUrl": null,
+    "qrCode": null
+  },
+  {
+    "slug": "looklab",
+    "name": "LookLab",
+    "category": "Photo editing",
+    "platforms": "Mac-first",
+    "stage": "In development",
+    "headline": "Find the right look faster.",
+    "short": "Explore film-inspired colors and optical looks on the same photograph before choosing a favorite.",
+    "description": "A quick, visual way to compare photographic treatments. Instead of opening a stack of edits, explore how lens character and film-inspired color work together on your own image.",
+    "features": [
+      [
+        "Preview in seconds",
+        "Explore looks on the same photograph with quick, interactive previews."
+      ],
+      [
+        "Mix film and lens character",
+        "Adjust film-inspired color and optical treatment independently."
+      ],
+      [
+        "Compare with the original",
+        "Use an intensity control and before/after comparison to make the look yours."
+      ],
+      [
+        "Preserve the source",
+        "Export a separate image when you're happy with the result."
+      ]
+    ],
+    "note": "The first milestone is Mac-first. Final platform and format support will be announced before release.",
+    "appStoreUrl": null,
+    "qrCode": null
+  },
+  {
+    "slug": "filmlab",
+    "name": "FilmLab",
+    "category": "Creative photography",
+    "platforms": "iPhone · iPad",
+    "stage": "In development",
+    "headline": "Film character, made personal.",
+    "short": "Combine film-inspired color and texture with simulated lens character for a personal photographic look.",
+    "description": "A creative camera and photo editor that lets you choose a lens treatment and a film-inspired profile independently. Build a look that feels like your own, whether you're capturing a new photo or editing one you love.",
+    "features": [
+      [
+        "Choose your lens character",
+        "Explore optical treatments that suggest different photographic styles."
+      ],
+      [
+        "Experiment with the film look",
+        "Combine color, tone and grain treatments without committing to one recipe."
+      ],
+      [
+        "Save favorite combinations",
+        "Recall the looks you like and adjust the strengths to suit each photograph."
+      ],
+      [
+        "Work with your photos",
+        "Preview a treatment through the camera or edit an imported image, then export a new copy."
+      ]
+    ],
+    "note": "Simulated optical effects do not change the physical lens. The catalog and supported features may evolve before release.",
+    "appStoreUrl": null,
+    "qrCode": null
+  },
+  {
+    "slug": "lenslab",
+    "name": "LensLab",
+    "category": "Camera & composition",
+    "platforms": "iPhone · iPad",
+    "stage": "In development",
+    "headline": "Start seeing in focal lengths.",
+    "short": "Explore familiar focal lengths and simulated aperture looks before composing your next photograph.",
+    "description": "A photographic learning tool and camera concept for understanding how focal length and aperture shape a composition. Think in millimeters and f-stops, rather than only camera zoom labels.",
+    "features": [
+      [
+        "Explore the frame",
+        "Compare familiar focal lengths, from wide perspectives to tighter compositions."
+      ],
+      [
+        "See how aperture feels",
+        "Experiment with simulated depth and blur to understand how an aperture choice affects a scene."
+      ],
+      [
+        "Compose deliberately",
+        "Use framing and focus previews to make more informed creative choices."
+      ],
+      [
+        "Learn what your camera can do",
+        "Understand the difference between the device's actual optics and a simulated photographic treatment."
+      ]
+    ],
+    "note": "Focal lengths are equivalent framing estimates. Simulated apertures do not alter the device’s physical aperture. Camera support and final capture behavior will be confirmed before release.",
+    "appStoreUrl": null,
+    "qrCode": null
+  }
+]
